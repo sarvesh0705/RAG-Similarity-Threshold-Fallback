@@ -230,9 +230,4 @@ The `uploads/` and `chroma_db/` directories are created automatically when the a
 - Improve retrieval evaluation and answer validation.
 - Add a user-friendly chatbot interface.
 
-## Author
 
-**Umamaheswari A.**
-
-GitHub: https://github.com/umahh06
-"# RAG-Similarity-Threshold-Fallback" 
